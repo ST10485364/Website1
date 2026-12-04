@@ -66,7 +66,7 @@ Result: Clean CSS file with no git errors.
 Problem: Feedback: "replace the local file:///C:/ link in contact.html"
 File: `contact.html`
 Before:`<a href="file:///C:/Users/Dr%20...">`
-After:	`<a href="index.html">index</a>` (project-relative path)
+After:	`<a href="index.html">Home</a>` (project-relative path)
 Result: No local file paths, all links work online.
 
 #### 4. Fixed Hero Image Overlap - "Fast and Reliable Electrical Services"
@@ -126,7 +126,7 @@ Result: 8 references now in proper Harvard format, no Bing tracking links.
 Problem: User removed logo during edits.
 File: All HTML files
 Change: Added back:
-<div class="logo"><img src="../images/NextGen Electronics Logo.png" alt="NextGen Logo"></div>
+<div class="logo"><img src=(empty)images/logo.jpg" alt="NextGen Logo"></div>
 Result: Logo visible beside navigation on all pages.
 
 #### 12. Fixed Contact Form Email Bug

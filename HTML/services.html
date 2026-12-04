@@ -7,17 +7,17 @@
     <meta name="keywords" content="electrical services, residential wiring, commercial electrical, industrial electrical, generator installation, ceiling fan installation, electrical panel upgrades">
     <meta name="description" content="Explore the wide range of electrical services offered by NextGenElectronics, including residential, commercial, and industrial solutions.">
     <meta name="author" content="NextGen Electronics">
-      <link rel="sitemap" type="application/xml" title="Sitemap" href="../sitemap.xml">
-      <link rel="icon" href="../images/NextGen Electronics Logo.png" type="image/png">
- <link rel="stylesheet" href="../css/stylesheet.css" type="text/css"/>
- <script src="js/script.js" defer></script>
+      <link rel="sitemap" type="application/xml" title="Sitemap" href="(empty)sitemap.xml">
+      <link rel="icon" href="(empty)images/logo.jpg" type="image/jpeg">
+ <link rel="stylesheet" href="(empty)css/stylesheet.css" type="text/css"/>
+ <script src="(empty)js/script.js" defer></script>
 </head>
 <body>
     <header>
 
     <nav>
         <ul>
-            <li><a href="index.html">index</a></li>
+            <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="services.html">Services</a></li>
             <li><a href="enquiry.html">Enquiry</a></li>
@@ -27,7 +27,12 @@
 </header>
       <h1><strong>Services</strong></h1>
         <p> NextGen Electronics offers a all types of electrical services including residential services, commercial services, and industrial services. </p>
-    <section class="Services">
+        
+        <label for="searchInput">Search our services:</label>
+    <input type="text" id="searchInput" placeholder="e.g. wiring, generator">
+    <p id="noResults" hidden>No services match your search.</p>
+
+    <section class="Services" id="productList">
         <h2>Residential services</h2>
         <ol>
             <li>Electrical wiring and rewiring </li>
@@ -59,7 +64,7 @@
             Note: The total cost of the service will be calculated and sent to your email after submission.<br></br>
             Note: You get a service discount for every discount requested.</p>
 
-        <form id="serviceForm" >
+        <form id="serviceForm" novalidate>
             <label for ="name">Name:</label>
             <input type="text" id="name" name="name" required><br></br>
             <label for ="email">Email:</label>
@@ -109,96 +114,7 @@
           <p id="formMessage"></p>    
         </form>   
     </section>
-    <script> 
-         (function() {
-    const RECIPIENT_EMAIL = "NextGenElectronics@gmail.com";
-
-    const form = document.getElementById("serviceForm");
-    const status = document.getElementById("formMessage");
-
-    function enc(s) {
-        return encodeURIComponent(s);
-    }
-
-    function composeMailto(to , subject, body) {
-        return `mailto:${enc(to)}?subject=${enc(subject)}&body=${enc(body)}`;
-    }
-
-    function composeGmail(to, subject, body) {
-        return `https://mail.google.com/mail/?view=cm&fs=1&to=${enc(to)}&su=${enc(subject)}&body=${enc(body)}`;
-    }
-
-    function composeOutlook(to, subject, body) {
-        return `https://outlook.live.com/owa/?path=/mail/action/compose&to=${enc(to)}&subject=${enc(subject)}&body=${enc(body)}`;
-    }
-
-    form.addEventListener("submit", function(e) {
-        e.preventDefault();
-             // Form validation script
-
-
-const name = form.name.value.trim();
-const email = form.email.value.trim();
-const number = form .number.value.trim();
-const service = form.service.value.trim();
-const service2 = form.service2.value.trim();
-
-status.textContent = "";
-status.style.fontWeight = "bold";
-
-// Basic validation
-if (!name || !email || !number || !service) {
-    alert("Please fill in all required fields.");
-    event.preventDefault();
-} else if (!email.includes("@") || !email.includes(".")) {
-    alert("Please enter a valid email address.");
-    event.preventDefault();
-} else if (isNaN(number) || number.length < 10) {
-    alert("Please enter a valid contact number.");
-    return;
-}
- 
-const sendMethod = (form.querySelector('input[name="sendMethod"]:checked') || {}).value || "mailto";
-    const subject = 'NextGen Electronics Contact Form Submission';
-
-    const body =[
-        'Hello,',
-        '',
-        'You have received a new message from your website contact form.',
-       ' Service one:', service,'',
-       ' Service two: ', service2,'',
-        '',
-        'Name:${name}',
-        'Email:${email}',
-        'Phone:${phone}',
-        'Service Required:${service}',
-        'Service Two:${service2}',
-        'Sent from NextGen Electronics website contact form.'
-    ].join('\n');
     
-    let url = "";
-    if (sendMethod === "gmail") {
-        url = composeGmail(RECIPIENT_EMAIL, subject, body);
-        window.open(url, '_blank','noreferrer');
-    } else if (sendMethod === 'outlook') {
-        url = composeOutlook(RECIPIENT_EMAIL, subject, body);
-        window.open(url, '_blank','noreferrer');
-    } else {
-        url = composeMailto(RECIPIENT_EMAIL, subject, body);
-        window.location .href = url;
-    }
-
-    status.style.color = "green";
-    status.textContent = "Thank you, we have received your request! We will get back to you soon.";
-
-    form.reset();
-    });
-})();
-    </script>
-
- 
-
-
     <!--This form will allow for all custormers to request a service-->
     <!--This part of the script will make sure that the person has filled all the needed information before submitting or wanting to calculate the total-->
 
