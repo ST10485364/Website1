@@ -126,7 +126,7 @@ Result: 8 references now in proper Harvard format, no Bing tracking links.
 Problem: User removed logo during edits.
 File: All HTML files
 Change: Added back:
-<div class="logo"><img src=(empty)images/logo.jpg" alt="NextGen Logo"></div>
+<div class="logo"><img src=images/logo.jpg" alt="NextGen Logo"></div>
 Result: Logo visible beside navigation on all pages.
 
 #### 12. Fixed Contact Form Email Bug
