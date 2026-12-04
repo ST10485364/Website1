@@ -12,7 +12,7 @@ https://github.com/ST10485364/Website1.git)
 5.	Educate everyone about the safety of working electricity
 
 # key features
-1. Homepage: this would be the introduction to NextGen electricity, the mission statement.
+1. index: this would be the introduction to NextGen electricity, the mission statement.
 2. About Us page: the description of the company as well as its history, team profiles and contact information.
 3. Products/Services page: This will showcase the eco-friendly products, recycling programs and workshops.
 4. E-commerce functionality: Online store so people can purchase the eco-friendly.
@@ -26,7 +26,7 @@ https://github.com/ST10485364/Website1.git)
 
 # Changelog
 I managed to make the images display when running the website.
-I fixed the navigation system to work when going from the contact page to the homepage.
+I fixed the navigation system to work when going from the contact page to the index.
 
 
 # Wireframes
@@ -66,7 +66,7 @@ Result: Clean CSS file with no git errors.
 Problem: Feedback: "replace the local file:///C:/ link in contact.html"
 File: `contact.html`
 Before:`<a href="file:///C:/Users/Dr%20...">`
-After:	`<a href="homepage.html">Homepage</a>` (project-relative path)
+After:	`<a href="index.html">index</a>` (project-relative path)
 Result: No local file paths, all links work online.
 
 #### 4. Fixed Hero Image Overlap - "Fast and Reliable Electrical Services"
@@ -110,7 +110,7 @@ Result: Contact page and Trading Hours are left aligned as requested.
 #### 9. Fixed Broken Image Paths and Hero Image URL
 Problem:`"Several image paths and hero image URL are also broken"
 File: All HTML + CSS
-Before: `../Images/` and `background-image: url(broken link)`
+Before: `../images/` and `background-image: url(broken link)`
 After: `../images/` (lowercase) and `.Hero-image { background-color: #e8e8e8; background-image: none; }`
 Result: All images load correctly.
 

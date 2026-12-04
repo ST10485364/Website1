@@ -89,8 +89,22 @@ footer {
   padding: 10px 0;
   width: 100%;
 }
+.hide { display: none; }
 
-/* --- HOMEPAGE --- */
+.error-message {
+  display: block;
+  color: #b00020;
+  font-size: 14px;
+  margin: -4px 0 10px;
+}
+
+input.input-error,
+select.input-error,
+textarea.input-error {
+  border: 2px solid #b00020;
+}
+
+/* --- index --- */
 .Hero-image {
   background-color: #e8e8e8;
   background-image: none;
@@ -251,6 +265,11 @@ button:hover { background-color: #555; color: white; }
 .contact, .trading-hours, .contact-form {
   text-align: left;
   padding: 20px;
+}
+.map-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
 }
 
 /* --- RESPONSIVE --- */
