@@ -56,61 +56,61 @@ Dates are in the format.
 ## Part 3 changes
 
 #### 1. Critical Fix - CSS Folder Not Loading Online
-- **Date:** [DATE]
+- **Date:** 20 October 2026
 - **Problem:** The folder was `CSS/` (uppercase) but the HTML referenced a lowercase path. GitHub Pages is case-sensitive, so the site showed without styling.
 - **Files:** All 5 HTML files and the folder structure
 - **Change:** Renamed `CSS/` to `css/` and updated all stylesheet links to `css/stylesheet.css`.
 - **Result:** Styling loads online.
 
 #### 2. CSS Merge Conflict Removal
-- **Date:** [DATE]
+- **Date:** 20 October 2026
 - **Problem:** Leftover Git merge-conflict text in the CSS.
 - **File:** `css/stylesheet.css`
 - **Change:** Deleted the lines `<<<<<<< HEAD`, `=======` and `>>>>>>> main`.
 - **Result:** Clean CSS file with no Git markers.
 
 #### 3. Fixed Broken `file:///C:/` Link in contact.html
-- **Date:** [DATE]
+- **Date:** 20 October 2026
 - **Problem:** A local file path that only works on my computer.
 - **File:** `contact.html`
 - **Change:** Replaced it with `<a href="index.html">Home</a>`.
 - **Result:** No local file paths, all links work online.
 
 #### 4. Fixed Hero Image Overlap
-- **Date:** [DATE]
+- **Date:** 20 October 2026
 - **Problem:** Hero text overlapped the paragraph on iPad Mini (768px) and iPhone 16 Pro Max (440px).
 - **File:** `css/stylesheet.css`
 - **Change:** Replaced `position: absolute` with a flex layout (`.Hero-image { display: flex; min-height: 250px; }`, `.Hero-text { position: static; }`).
 - **Result:** Hero text stays inside the grey box at all breakpoints.
 
 #### 5. Fixed Missing Message Box
-- **Date:** [DATE]
+- **Date:** 20 October 2026
 - **Problem:** The Contact page showed the Message label but no input area.
 - **Files:** `css/stylesheet.css`, `contact.html`
 - **Change:** Replaced `#message { display: none; }` with `display: block !important; min-height: 130px;`. Changed the textarea to `rows="6"` and added a placeholder. Removed invalid `<br></br>` tags.
 - **Result:** The message box is visible and usable.
 
 #### 6. Fixed Navigation Inline Styles and Mobile Cut-off
-- **Date:** [DATE]
+- **Date:** 20 October 2026
 - **Problem:** Inline nav styles, and navigation cut off at 375px.
 - **Files:** All 5 HTML files, `css/stylesheet.css`
 - **Change:** Removed the inline style from `<ul>` and moved it to CSS with a `@media (max-width: 600px)` rule that wraps the links.
 - **Result:** No inline styles, and the nav wraps on small screens.
 
 #### 7. Fixed Button Hover Selector
-- **Date:** [DATE]
+- **Date:** 20 October 2026
 - **File:** `css/stylesheet.css`
 - **Change:** `button :hover` changed to `button:hover` (removed the space).
 - **Result:** The hover effect works.
 
 #### 8. Fixed Text Alignment
-- **Date:** [DATE]
+- **Date:** 20 October 2026
 - **File:** `css/stylesheet.css`
 - **Change:** Changed paragraphs, headings, and the contact and trading-hours sections to `text-align: left`.
 - **Result:** Contact and Services text is left aligned.
 
 #### 9. Fixed Broken Image Paths and Hero Image URL
-- **Date:** [DATE]
+- **Date:** 24 October 2026
 - **Files:** All HTML files, `css/stylesheet.css`
 - **Change:** Removed the broken hero background URL (`.Hero-image { background-color: #e8e8e8; background-image: none; }`). Image paths are now lowercase, for example `images/pole.jpg`.
 - **Result:** All images load.
@@ -122,13 +122,13 @@ Dates are in the format.
 - **Result:** 8 references in Harvard format with no tracking links.
 
 #### 11. Logo Added Back to Header
-- **Date:** [DATE]
+- **Date:** 24 October 2026
 - **File:** `index.html`
 - **Change:** Re-added `<div class="logo"><img src="images/logo.jpg" alt="NextGen Logo"></div>`.
 - **Result:** The logo shows beside the navigation on the home page.
 
 #### 12. Fixed Contact Form Email Bug
-- **Date:** [DATE]
+- **Date:** 24 October 2026
 - **Files:** `contact.html`, `services.html` (later moved into `js/script.js`, see entry 17)
 - **Change:** Replaced `'Name:${name}'` (single quotes, no interpolation) with template literals.
 - **Result:** The email shows the user's real details.
