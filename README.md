@@ -51,7 +51,7 @@ I fixed the navigation system to work when going from the contact page to the in
 # Changelog
 
 This documents all changes made based on lecturer feedback and self-found bugs.
-Dates are in the format DD Month YYYY.
+Dates are in the format.
 
 ## Part 3 changes
 
